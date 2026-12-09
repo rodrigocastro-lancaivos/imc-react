@@ -3,3 +3,7 @@ dist/
 !.env.example
 .vercel/
 .DS_Store
+.env
+.env.*
+playwright-report/
+test-results/
