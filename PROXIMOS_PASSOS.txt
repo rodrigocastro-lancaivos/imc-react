@@ -1,0 +1,31 @@
+ATUALIZAÇÃO DA ATIVIDADE 2 — MEU IMC
+
+O que foi preparado:
+- Regra de cálculo e classificação extraída para src/imc.js.
+- Serviço compartilhado em src/handle-imc.js.
+- Endpoint POST /api/imc em api/imc.js.
+- Adaptador local do endpoint no Vite em vite.config.js.
+- src/main.jsx alterado somente na classificação e no cálculo; login, histórico, banners e Stripe foram preservados.
+- Testes unitários, integração HTTP, funcionais e E2E.
+- Configuração Playwright.
+- Workflow de CI em .github/workflows/ci.yml.
+
+ANTES DE EXECUTAR:
+1. Faça uma cópia de segurança da sua pasta original.
+2. Copie o conteúdo deste ZIP para dentro da pasta original do projeto, substituindo os arquivos correspondentes. NÃO apague a pasta .git se ela existir.
+3. Abra o terminal CMD na pasta que contém package.json e execute:
+   npm install
+   npx playwright install chromium
+   npm run test:unit
+   npm run test:integration
+   npm run test:functional
+   npm run test:e2e
+   npm run build
+
+IMPORTANTE:
+- O package-lock.json original está incluído; o comando npm install atualizará o lockfile para incluir Playwright.
+- Não execute npm ci antes de atualizar o lockfile com npm install.
+- Não envie .env.local, tokens, chaves Supabase ou Stripe.
+- Não altere ainda o deploy automático da Vercel. Primeiro vamos confirmar os testes e o repositório GitHub.
+- Não crie outro projeto Supabase/Stripe/Vercel e não execute o SQL novamente.
+- A pasta .vercel e a pasta .git não foram incluídas no ZIP.
